@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-13 01:08 UTC",
+  "commit": "64667bf3",
+  "sha": "64667bf3c6f6a7fbc474404e331a787165efbf7d",
+  "url": "https://github.com/gotm-model/source",
+  "subject": "Docs: the GOTM logo above the title in the left column; GOTM 8 preview titled 'GOTM 8 (preview)' instead of the version of its CMakeLists.txt",
+  "cases_commit": "42e45c3",
+  "steps": {
+   "Build": "passed",
+   "Unit tests": "passed",
+   "Test cases": "passed",
+   "Same results as the previous run": "failed",
+   "Python tests": "passed",
+   "Python and Fortran bit-identical": "passed",
+   "Python tests with STIM": "passed"
+  }
+ },
+ {
   "time": "2026-12-12 01:05 UTC",
   "commit": "c955c572",
   "sha": "c955c572f33a93af36b440b053224ff4519e8bde",
