@@ -93,7 +93,7 @@
          end do
       case(1) !Sigma, the fraction each layer occupies is specified.
          LEVEL2 "external specified sigma coordinates"
-         open (grid_unit,FILE =grid_file,status='unknown',ERR=100)
+         open (grid_unit,FILE =grid_file,status='old',ERR=100)
          read (grid_unit,*) nlayers
          if (nlayers /= nlev) then
             FATAL "number of layers spefified in file <> # of model layers"
@@ -117,7 +117,7 @@
          end if
      case(2) !Cartesian, the layer thickness is read from file
          LEVEL2 "external specified cartesian coordinates"
-         open (grid_unit,FILE =grid_file,ERR=100)
+         open (grid_unit,FILE =grid_file,status='old',ERR=100)
 ! Observations is called after meanflow is initialised, and we don#t have
 ! zeta_method
 !        if (zeta%method /= 0) then
