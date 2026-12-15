@@ -4,18 +4,18 @@ jobs:
   gfortran:
     strategy:
       matrix:
-        version: [9, 10, 11, 12]
+        version: [11, 12, 13, 14]
         os: ["ubuntu-latest"]
-        include:
+        # include:
           #- version: 7
           #os: ubuntu-20.04
           #- version: 8
           #os: ubuntu-20.04
           #cmake_args: -DFABM_USE_CONTIGUOUS=OFF
-          - version: 13
-            os: ubuntu-24.04
-          - version: 14
-            os: ubuntu-24.04
+          # - version: 13
+          #   os: ubuntu-24.04
+          # - version: 14
+          #   os: ubuntu-24.04
       fail-fast: false
     runs-on: ${{ matrix.os }}
     steps:
