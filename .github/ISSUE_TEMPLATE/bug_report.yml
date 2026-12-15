@@ -1,0 +1,46 @@
+name: Bug report
+description: GOTM crashes, gives wrong results or does not build.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Questions about using GOTM belong in [Discussions (Q&A)](https://github.com/gotm-model/gotm/discussions/categories/q-a).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead. Paste error messages as text.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce it
+      description: The case (one of gotm-cases, or attach your gotm.yaml and input files) and the commands you ran.
+    validations:
+      required: true
+  - type: dropdown
+    id: line
+    attributes:
+      label: GOTM version line
+      description: Sets the label the issues are sorted by (the exact version goes below).
+      options:
+        - GOTM 6 (master, releases 6.x)
+        - GOTM 7 (branch pre-v7, in development)
+        - GOTM 8 (preview)
+        - older than GOTM 6
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: GOTM version
+      description: The output of `gotm --version` (or `gotm-py --version`).
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      description: Operating system, compiler and its version, and how GOTM was built (CMake, conda, pip).
