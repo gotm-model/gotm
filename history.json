@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-15 01:08 UTC",
+  "commit": "640f1ea2",
+  "sha": "640f1ea2e7b06e29668f6d78d8b3e7a9d6db6882",
+  "url": "https://github.com/gotm-model/source",
+  "subject": "GOTM 8 preview: the add-ons' pages and chapters need the private add-on repositories: GOTM_ADDONS_TOKEN (secret, optional) for https; without it they are left out; git never prompts",
+  "cases_commit": "42e45c3",
+  "steps": {
+   "Build": "passed",
+   "Unit tests": "passed",
+   "Test cases": "passed",
+   "Same results as the previous run": "passed",
+   "Python tests": "passed",
+   "Python and Fortran bit-identical": "passed",
+   "Python tests with STIM": "passed"
+  }
+ },
+ {
   "time": "2026-12-13 01:08 UTC",
   "commit": "64667bf3",
   "sha": "64667bf3c6f6a7fbc474404e331a787165efbf7d",
