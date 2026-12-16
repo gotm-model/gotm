@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-16 01:08 UTC",
+  "commit": "fa714368",
+  "sha": "fa7143681ca75bd9a328c950807ed3aa1c1fe2c6",
+  "url": "https://github.com/gotm-model/gotm",
+  "subject": "Day-to-day work: clean builds and fresh builds (cmake --build --target clean, --clean-first, cmake --fresh, rm -rf build/<name>); a row in the summary",
+  "cases_commit": "c4005b1",
+  "steps": {
+   "Build": "passed",
+   "Unit tests": "passed",
+   "Test cases": "passed",
+   "Same results as the previous run": "failed",
+   "Python tests": "passed",
+   "Python and Fortran bit-identical": "passed",
+   "Python tests with STIM": "passed"
+  }
+ },
+ {
   "time": "2026-12-15 01:08 UTC",
   "commit": "640f1ea2",
   "sha": "640f1ea2e7b06e29668f6d78d8b3e7a9d6db6882",
