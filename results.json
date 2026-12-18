@@ -1,5 +1,5 @@
 {
- "time": "2026-12-16 01:08 UTC",
+ "time": "2026-12-18 01:07 UTC",
  "platform": "Linux x86_64",
  "compiler": "GNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
  "python": "3.15.2",
@@ -8,11 +8,11 @@
    "name": "gotm-model/gotm",
    "url": "https://github.com/gotm-model/gotm",
    "branch": "pre-v7",
-   "commit": "fa714368",
-   "sha": "fa7143681ca75bd9a328c950807ed3aa1c1fe2c6",
-   "subject": "Day-to-day work: clean builds and fresh builds (cmake --build --target clean, --clean-first, cmake --fresh, rm -rf build/<name>); a row in the summary",
-   "date": "2026-12-15",
-   "committed": "2026-12-15T12:23:06+01:00",
+   "commit": "c06f2a93",
+   "sha": "c06f2a9353cc63d1d3cd89bba76c719152c739e6",
+   "subject": "gotm7_developers: sediment-heat in the table of work in progress; a slide on it: one add-on for GOTM and MBW, with the shallow-lake example",
+   "date": "2026-12-17",
+   "committed": "2026-12-17T16:27:24+01:00",
    "local_changes": false
   },
   {
@@ -27,25 +27,25 @@
    "local_changes": false
   }
  ],
- "previous_commit": "640f1ea2",
+ "previous_commit": "fa714368",
  "summary": {
-  "passed": 6,
-  "failed": 1,
+  "passed": 7,
+  "failed": 0,
   "skipped": 0
  },
  "steps": [
   {
    "name": "Build",
    "state": "passed",
-   "seconds": 2.4,
-   "log": "CMake Warning (deprecated) at extern/gsw/CMakeLists.txt:1 (cmake_minimum_required):\n  Compatibility with CMake < 3.10 will be removed from a future version of\n  CMake.\n\n  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n  to tell CMake that the project requires at least <min> but has been updated\n  to work with policies introduced by <max> or earlier.\nThis warning is for project developers.  Use -Wno-author or -Wno-deprecated\nto suppress it.\n\n-- Option: GSW_BUILD_STATIC_LIBS: ON\n-- Option: GSW_BUILD_SHARED_LIBS: OFF\n-- fortran-yaml: <code>/extern/flexout/extern/fortran-yaml 3657311\nCMake Warning (deprecated) at extern/CVMix-src/CMakeLists.txt:1 (cmake_minimum_required):\n  Compatibility with CMake < 3.10 will be removed from a future version of\n  CMake.\n\n  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n  to tell CMake that the project requires at least <min> but has been updated\n  to work with policies introduced by <max> or earlier.\nThis warning is for project developers.  Use -Wno-author or -Wno-deprecated\nto suppress it.\n\n-- Configuring done (0.4s)\n-- Generating done (0.1s)\n-- Build files have been written to: <code>/build\n[1/59] Generating Fortran dyndep file extern/flexout/src/CMakeFiles/field_manager.dir/Fortran.dd\n[2/59] Generating Fortran dyndep file extern/yaml/CMakeFiles/yaml.dir/Fortran.dd\n[3/59] Generating Fortran dyndep file util/CMakeFiles/gotm_kinds.dir/Fortran.dd\n[4/59] Generating Fortran dyndep file util/CMakeFiles/jmfwg06.dir/Fortran.dd\n[5/59] Generating Fortran dyndep file extern/CVMix-src/src/CMakeFiles/cvmix_objects.dir/Fortran.dd\n[6/59] Generating Fortran dyndep file airsea/CMakeFiles/airsea.dir/Fortran.dd\n[7/59] Generating Fortran dyndep file extern/flexout/src/CMakeFiles/output_manager.dir/Fortran.dd\n[8/59] Generating Fortran dyndep file extern/fabm/CMakeFiles/fabm_base.dir/Fortran.dd\n[9/59] Retrieving description of last FABM commit...\n[10/56] Retrieving description of last STIM commit...\n-- On branch remotes/origin/HEAD with commit id c66b837\n[11/56] Generating Fortran dyndep file extern/CVMix-src/CMakeFiles/cvmix_static.dir/Fortran.dd\n[12/56] Generating Fortran dyndep file extern/fabm/models/au/CMakeFiles/fabm_models_au.dir/Fortran.dd\n[13/56] Generating Fortran dyndep file extern/fabm/models/csiro/CMakeFiles/fabm_models_csiro.dir/Fortran.dd\n[14/56] Generating Fortran dyndep file extern/fabm/models/jrc/CMakeFiles/fabm_models_jrc.dir/Fortran.dd\n[15/56] Generating Fortran dyndep file extern/fabm/models/akvaplan/CMakeFiles/fabm_models_akvaplan.dir/Fortran.dd\n[16/56] Generating Fortran dyndep file extern/gsw/CMakeFiles/gsw_objects.dir/Fortran.dd\n[17/56] Generating Fortran dyndep file extern/fabm/models/bb/CMakeFiles/fabm_models_bb.dir/Fortran.dd\n[18/56] Generating Fortran dyndep file extern/fabm/models/iow/CMakeFiles/fabm_models_iow.dir/Fortran.dd\n[19/56] Generating Fortran dyndep file extern/fabm/models/niva/CMakeFiles/fabm_models_niva.dir/Fortran.dd\n[20/56] Generating Fortran dyndep file extern/fabm/models/nersc/CMakeFiles/fabm_models_nersc.dir/Fortran.dd\n[21/56] Generating Fortran dyndep file extern/fabm/models/selma/CMakeFiles/fabm_models_selma.dir/Fortran.dd\n[22/56] Generating Fortran dyndep file extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/Fortran.dd\n[23/56] Generating Fortran dyndep file extern/fabm/models/msi/CMakeFiles/fabm_models_msi.dir/Fortran.dd\n[24/56] Generating Fortran dyndep file extern/fabm/models/gotm/CMakeFiles/fabm_models_gotm.dir/Fortran.dd\n[25/56] Generating Fortran dyndep file extern/fabm/models/examples/CMakeFiles/fabm_models_examples.dir/Fortran.dd\n[26/56] Generating Fortran dyndep file extern/fabm/models/pml/CMakeFiles/fabm_models_pml.dir/Fortran.dd\n[27/56] Generating Fortran dyndep file extern/fabm/models/su/CMakeFiles/fabm_models_su.dir/Fortran.dd\n[28/56] Building Fortran preprocessed extern/stim/CMakeFiles/stim.dir/src/stim_version.F90-pp.f90\n[29/56] Generating Fortran dyndep file extern/gsw/CMakeFiles/gsw_static.dir/Fortran.dd\n[30/56] Generating Fortran dyndep file extern/stim/CMakeFiles/stim.dir/Fortran.dd\n[31/56] Retrieving description of last GOTM commit...\n-- On branch pre-v7 with commit id v6.0.0-418-gfa714368\n[32/56] Generating Fortran dyndep file extern/fabm/CMakeFiles/fabm.dir/Fortran.dd\n[33/56] Building Fortran object extern/stim/CMakeFiles/stim.dir/src/stim_version.F90.o\n[34/56] Building Fortran preprocessed gotmlib/CMakeFiles/gotm.dir/gotm.F90-pp.f90\n[35/56] Building Fortran preprocessed util/CMakeFiles/util.dir/gotm_version.F90-pp.f90\n[36/56] Generating Fortran dyndep file util/CMakeFiles/util.dir/Fortran.dd\n[37/56] Generating Fortran dyndep file input/CMakeFiles/input_manager.dir/Fortran.dd\n[38/56] Generating Fortran dyndep file fabm/CMakeFiles/gotm_fabm.dir/Fortran.dd\n[39/56] Generating Fortran dyndep file turbulence/CMakeFiles/turbulence.dir/Fortran.dd\n[40/58] Generating Fortran dyndep file config/CMakeFiles/config.dir/Fortran.dd\n[41/58] Building Fortran object util/CMakeFiles/util.dir/gotm_version.F90.o\n[42/58] Generating Fortran dyndep file gotm_cvmix/CMakeFiles/gotm_cvmix.dir/Fortran.dd\n[43/58] Generating Fortran dyndep file extern/stim/CMakeFiles/gotm_stim.dir/Fortran.dd\n[44/58] Generating Fortran dyndep file stokes_drift/CMakeFiles/stokes_drift.dir/Fortran.dd\n[45/58] Generating Fortran dyndep file observations/CMakeFiles/observations.dir/Fortran.dd\n[46/58] Generating Fortran dyndep file airsea/CMakeFiles/airsea_driver.dir/Fortran.dd\n[47/58] Generating Fortran dyndep file fabm/CMakeFiles/gotm_fabm_io.dir/Fortran.dd\n[48/58] Linking Fortran static library extern/stim/libstim.a\n[49/58] Generating Fortran dyndep file meanflow/CMakeFiles/meanflow.dir/Fortran.dd\n[50/58] Building Fortran object turbulence/CMakeFiles/turbulence.dir/gotm_lib_version.F90.o\n[51/58] Generating Fortran dyndep file seagrass/CMakeFiles/seagrass.dir/Fortran.dd\n[52/58] Generating Fortran dyndep file gotmlib/CMakeFiles/gotm.dir/Fortran.dd\n[53/60] Linking Fortran static library util/libutil.a\n[54/60] Generating Fortran dyndep file CMakeFiles/gotm_exe.dir/Fortran.dd\n[55/61] Linking Fortran static library turbulence/libturbulence.a\n[56/61] Building Fortran object gotmlib/CMakeFiles/gotm.dir/print_version.F90.o\n[57/61] Building Fortran object gotmlib/CMakeFiles/gotm.dir/gotm.F90.o\n[58/60] Linking Fortran static library gotmlib/libgotm.a\n[59/60] Building Fortran object CMakeFiles/gotm_exe.dir/src/gotm/main.F90.o\n[60/60] Linking Fortran executable gotm\nGNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
+   "seconds": 1.5,
+   "log": "CMake Warning (deprecated) at extern/gsw/CMakeLists.txt:1 (cmake_minimum_required):\n  Compatibility with CMake < 3.10 will be removed from a future version of\n  CMake.\n\n  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n  to tell CMake that the project requires at least <min> but has been updated\n  to work with policies introduced by <max> or earlier.\nThis warning is for project developers.  Use -Wno-author or -Wno-deprecated\nto suppress it.\n\n-- Option: GSW_BUILD_STATIC_LIBS: ON\n-- Option: GSW_BUILD_SHARED_LIBS: OFF\n-- fortran-yaml: <code>/extern/flexout/extern/fortran-yaml 3657311\nCMake Warning (deprecated) at extern/CVMix-src/CMakeLists.txt:1 (cmake_minimum_required):\n  Compatibility with CMake < 3.10 will be removed from a future version of\n  CMake.\n\n  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n  to tell CMake that the project requires at least <min> but has been updated\n  to work with policies introduced by <max> or earlier.\nThis warning is for project developers.  Use -Wno-author or -Wno-deprecated\nto suppress it.\n\n-- Configuring done (0.5s)\n-- Generating done (0.2s)\n-- Build files have been written to: <code>/build\n[1/56] Generating Fortran dyndep file util/CMakeFiles/gotm_kinds.dir/Fortran.dd\n[2/56] Generating Fortran dyndep file extern/flexout/src/CMakeFiles/field_manager.dir/Fortran.dd\n[3/56] Generating Fortran dyndep file extern/yaml/CMakeFiles/yaml.dir/Fortran.dd\n[4/56] Generating Fortran dyndep file extern/CVMix-src/src/CMakeFiles/cvmix_objects.dir/Fortran.dd\n[5/56] Generating Fortran dyndep file util/CMakeFiles/jmfwg06.dir/Fortran.dd\n[6/56] Generating Fortran dyndep file airsea/CMakeFiles/airsea.dir/Fortran.dd\n[7/56] Generating Fortran dyndep file extern/CVMix-src/CMakeFiles/cvmix_static.dir/Fortran.dd\n[8/56] Retrieving description of last STIM commit...\n-- On branch remotes/origin/HEAD with commit id c66b837\n[9/56] Generating Fortran dyndep file extern/fabm/CMakeFiles/fabm_base.dir/Fortran.dd\n[10/56] Retrieving description of last FABM commit...\n[11/53] Generating Fortran dyndep file extern/flexout/src/CMakeFiles/output_manager.dir/Fortran.dd\n[12/53] Generating Fortran dyndep file extern/fabm/models/akvaplan/CMakeFiles/fabm_models_akvaplan.dir/Fortran.dd\n[13/53] Generating Fortran dyndep file extern/fabm/models/bb/CMakeFiles/fabm_models_bb.dir/Fortran.dd\n[14/53] Generating Fortran dyndep file extern/fabm/models/su/CMakeFiles/fabm_models_su.dir/Fortran.dd\n[15/53] Generating Fortran dyndep file extern/fabm/models/msi/CMakeFiles/fabm_models_msi.dir/Fortran.dd\n[16/53] Generating Fortran dyndep file extern/fabm/models/pml/CMakeFiles/fabm_models_pml.dir/Fortran.dd\n[17/53] Generating Fortran dyndep file extern/fabm/models/iow/CMakeFiles/fabm_models_iow.dir/Fortran.dd\n[18/53] Generating Fortran dyndep file extern/fabm/models/selma/CMakeFiles/fabm_models_selma.dir/Fortran.dd\n[19/53] Generating Fortran dyndep file extern/fabm/models/examples/CMakeFiles/fabm_models_examples.dir/Fortran.dd\n[20/53] Generating Fortran dyndep file extern/gsw/CMakeFiles/gsw_objects.dir/Fortran.dd\n[21/53] Generating Fortran dyndep file extern/fabm/models/niva/CMakeFiles/fabm_models_niva.dir/Fortran.dd\n[22/53] Building Fortran preprocessed extern/stim/CMakeFiles/stim.dir/src/stim_version.F90-pp.f90\n[23/53] Generating Fortran dyndep file extern/fabm/models/au/CMakeFiles/fabm_models_au.dir/Fortran.dd\n[24/53] Generating Fortran dyndep file extern/fabm/models/csiro/CMakeFiles/fabm_models_csiro.dir/Fortran.dd\n[25/53] Generating Fortran dyndep file extern/fabm/models/jrc/CMakeFiles/fabm_models_jrc.dir/Fortran.dd\n[26/53] Generating Fortran dyndep file extern/fabm/models/nersc/CMakeFiles/fabm_models_nersc.dir/Fortran.dd\n[27/53] Generating Fortran dyndep file extern/fabm/models/gotm/CMakeFiles/fabm_models_gotm.dir/Fortran.dd\n[28/53] Generating Fortran dyndep file extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/Fortran.dd\n[29/53] Generating Fortran dyndep file extern/gsw/CMakeFiles/gsw_static.dir/Fortran.dd\n[30/53] Generating Fortran dyndep file extern/stim/CMakeFiles/stim.dir/Fortran.dd\n[31/53] Retrieving description of last GOTM commit...\n-- On branch pre-v7 with commit id v6.0.0-427-gc06f2a93\n[32/53] Generating Fortran dyndep file extern/fabm/CMakeFiles/fabm.dir/Fortran.dd\n[33/53] Building Fortran preprocessed util/CMakeFiles/util.dir/gotm_version.F90-pp.f90\n[34/53] Building Fortran object extern/stim/CMakeFiles/stim.dir/src/stim_version.F90.o\n[35/53] Generating Fortran dyndep file util/CMakeFiles/util.dir/Fortran.dd\n[36/53] Generating Fortran dyndep file input/CMakeFiles/input_manager.dir/Fortran.dd\n[37/53] Generating Fortran dyndep file fabm/CMakeFiles/gotm_fabm.dir/Fortran.dd\n[38/53] Generating Fortran dyndep file turbulence/CMakeFiles/turbulence.dir/Fortran.dd\n[39/55] Building Fortran object util/CMakeFiles/util.dir/gotm_version.F90.o\n[40/55] Generating Fortran dyndep file config/CMakeFiles/config.dir/Fortran.dd\n[41/55] Generating Fortran dyndep file airsea/CMakeFiles/airsea_driver.dir/Fortran.dd\n[42/55] Generating Fortran dyndep file gotm_cvmix/CMakeFiles/gotm_cvmix.dir/Fortran.dd\n[43/55] Generating Fortran dyndep file stokes_drift/CMakeFiles/stokes_drift.dir/Fortran.dd\n[44/55] Generating Fortran dyndep file extern/stim/CMakeFiles/gotm_stim.dir/Fortran.dd\n[45/55] Generating Fortran dyndep file observations/CMakeFiles/observations.dir/Fortran.dd\n[46/55] Generating Fortran dyndep file fabm/CMakeFiles/gotm_fabm_io.dir/Fortran.dd\n[47/55] Generating Fortran dyndep file meanflow/CMakeFiles/meanflow.dir/Fortran.dd\n[48/55] Building Fortran object turbulence/CMakeFiles/turbulence.dir/gotm_lib_version.F90.o\n[49/55] Generating Fortran dyndep file seagrass/CMakeFiles/seagrass.dir/Fortran.dd\n[50/55] Linking Fortran static library extern/stim/libstim.a\n[51/55] Generating Fortran dyndep file gotmlib/CMakeFiles/gotm.dir/Fortran.dd\n[52/57] Linking Fortran static library util/libutil.a\n[53/57] Generating Fortran dyndep file CMakeFiles/gotm_exe.dir/Fortran.dd\n[54/58] Linking Fortran static library turbulence/libturbulence.a\n[55/58] Building Fortran object gotmlib/CMakeFiles/gotm.dir/print_version.F90.o\n[56/58] Linking Fortran static library gotmlib/libgotm.a\n[57/58] Building Fortran object CMakeFiles/gotm_exe.dir/src/gotm/main.F90.o\n[58/58] Linking Fortran executable gotm\nGNU Fortran (conda-forge gcc 16.2.0-7) 16.2.0",
    "items": []
   },
   {
    "name": "Unit tests",
    "state": "passed",
    "seconds": 0.4,
-   "log": "[1/9] Retrieving description of last GOTM commit...\n-- On branch pre-v7 with commit id v6.0.0-418-gfa714368\n[2/9] Generating Fortran dyndep file tests/CMakeFiles/test_airsea.dir/Fortran.dd\n[3/9] Generating Fortran dyndep file tests/CMakeFiles/test_albedo.dir/Fortran.dd\n[4/9] Generating Fortran dyndep file tests/CMakeFiles/test_time.dir/Fortran.dd\n[5/9] Generating Fortran dyndep file tests/CMakeFiles/test_turbulence_columns.dir/Fortran.dd\n[6/9] Linking Fortran executable tests/test_time\n[7/9] Linking Fortran executable tests/test_turbulence_columns\n[8/9] Linking Fortran executable tests/test_albedo\n[9/9] Linking Fortran executable tests/test_airsea\n=== test_airsea\nSTOP longwave_radiation: illegal longwave_radiation_method\n basic variables:\n rh=      90.000000000000000     \n airp=    101325.00000000000     \n tw=      10.000000000000000     \n ta=      15.000000000000000     \n lon=    0.0000000000000000      lat=    45.000000000000000     \n cloud=  0.50000000000000000     \n u10=     5.0000000000000000     \n v10=    -5.0000000000000000     \n\n humidity related variables:\n es=      1202.5322247472943     \n ea=      1533.7711378996039     \n qs=      7.4148784878416106E-003\n qa=      9.4690379515686672E-003\n L=       0.0000000000000000     \n rhoa=    1.2176276419668499     \n\n net longwave radiation:\n=== test_albedo\n Testing for zenith angle ...\n Adjust 3rd parameter in c? to calculate for different year days\n\n Testing for annual variation ...\n Adjust 2nd parameter in p? and c? to calculate for zenith solar angels\n\n=== test_time\n    Time string to Julian day and seconds:\n        2000-01-01 00:00:00 -->      2451545           0\n        2001-01-01 00:00:00 -->      2451911           0\n    \n    Time difference between 2 Julian Days:\n        Seconds:     31622400\n        Days:             366\n    \n    Julian Day to calendar date:\n             2451545  --->         2000           1           1\n             2451911  --->         2001           1           1\n=== test_turbulence_columns\n    init_turbulence_yaml\n        done.\n    init_tridiagonal\n    post_init_turbulence\n        allocation turbulence memory..\n        done.\n         \n        --------------------------------------------------------\n        You are using the k-epsilon model\n        with the following properties:\n         \n            ce1                                  =   1.4399999999999999     \n            ce2                                  =   1.9199999999999999     \n            ce3minus                             = -0.62091190956673703     \n            ce3plus                              =   1.5000000000000000     \n            cex                                  =   1.4399999999999999     \n            ce4                                  =   0.0000000000000000     \n            sig_k                                =   1.0000000000000000     \n            sig_e                                =   1.3000000000000000     \n         \n            Value of the stability function\n            in the log-law,                   cm0 =  0.52646469697902409     \n            in shear-free turbulence,        cmsf =  0.73100603308426693     \n         \n            von Karman constant,           kappa =  0.41587378872813630     \n            homogeneous decay rate,            d =  -1.0869565217391306     \n            spatial decay rate (no shear), alpha =  -4.9744964669883514     \n            length-scale slope (no shear),     L =   7.3332863603023199E-002\n            steady-state Richardson-number, Ri_st=  0.25000000000000000     \n        --------------------------------------------------------\n         \n    clean_turbulence\n        de-allocating turbulence memory ...\n        done.\n    clean_tridiagonal\n OK: columns are independent; max tke A, B:   1.1405727414716287E-002   9.3068161957505696E-002",
+   "log": "[1/9] Retrieving description of last GOTM commit...\n-- On branch pre-v7 with commit id v6.0.0-427-gc06f2a93\n[2/9] Generating Fortran dyndep file tests/CMakeFiles/test_airsea.dir/Fortran.dd\n[3/9] Generating Fortran dyndep file tests/CMakeFiles/test_albedo.dir/Fortran.dd\n[4/9] Generating Fortran dyndep file tests/CMakeFiles/test_time.dir/Fortran.dd\n[5/9] Generating Fortran dyndep file tests/CMakeFiles/test_turbulence_columns.dir/Fortran.dd\n[6/9] Linking Fortran executable tests/test_time\n[7/9] Linking Fortran executable tests/test_turbulence_columns\n[8/9] Linking Fortran executable tests/test_airsea\n[9/9] Linking Fortran executable tests/test_albedo\n=== test_airsea\nSTOP longwave_radiation: illegal longwave_radiation_method\n basic variables:\n rh=      90.000000000000000     \n airp=    101325.00000000000     \n tw=      10.000000000000000     \n ta=      15.000000000000000     \n lon=    0.0000000000000000      lat=    45.000000000000000     \n cloud=  0.50000000000000000     \n u10=     5.0000000000000000     \n v10=    -5.0000000000000000     \n\n humidity related variables:\n es=      1202.5322247472943     \n ea=      1533.7711378996039     \n qs=      7.4148784878416106E-003\n qa=      9.4690379515686672E-003\n L=       0.0000000000000000     \n rhoa=    1.2176276419668499     \n\n net longwave radiation:\n=== test_albedo\n Testing for zenith angle ...\n Adjust 3rd parameter in c? to calculate for different year days\n\n Testing for annual variation ...\n Adjust 2nd parameter in p? and c? to calculate for zenith solar angels\n\n=== test_time\n    Time string to Julian day and seconds:\n        2000-01-01 00:00:00 -->      2451545           0\n        2001-01-01 00:00:00 -->      2451911           0\n    \n    Time difference between 2 Julian Days:\n        Seconds:     31622400\n        Days:             366\n    \n    Julian Day to calendar date:\n             2451545  --->         2000           1           1\n             2451911  --->         2001           1           1\n=== test_turbulence_columns\n    init_turbulence_yaml\n        done.\n    init_tridiagonal\n    post_init_turbulence\n        allocation turbulence memory..\n        done.\n         \n        --------------------------------------------------------\n        You are using the k-epsilon model\n        with the following properties:\n         \n            ce1                                  =   1.4399999999999999     \n            ce2                                  =   1.9199999999999999     \n            ce3minus                             = -0.62091190956673703     \n            ce3plus                              =   1.5000000000000000     \n            cex                                  =   1.4399999999999999     \n            ce4                                  =   0.0000000000000000     \n            sig_k                                =   1.0000000000000000     \n            sig_e                                =   1.3000000000000000     \n         \n            Value of the stability function\n            in the log-law,                   cm0 =  0.52646469697902409     \n            in shear-free turbulence,        cmsf =  0.73100603308426693     \n         \n            von Karman constant,           kappa =  0.41587378872813630     \n            homogeneous decay rate,            d =  -1.0869565217391306     \n            spatial decay rate (no shear), alpha =  -4.9744964669883514     \n            length-scale slope (no shear),     L =   7.3332863603023199E-002\n            steady-state Richardson-number, Ri_st=  0.25000000000000000     \n        --------------------------------------------------------\n         \n    clean_turbulence\n        de-allocating turbulence memory ...\n        done.\n    clean_tridiagonal\n OK: columns are independent; max tke A, B:   1.1405727414716287E-002   9.3068161957505696E-002",
    "items": [
     {
      "name": "test_airsea",
@@ -68,8 +68,8 @@
   {
    "name": "Test cases",
    "state": "passed",
-   "seconds": 60.0,
-   "log": "Running 22 case(s) with: <code>/build/gotm\n  entrainment         0.24 s  ok  entrainment.nc\n  rouse               0.36 s  ok  rouse.nc\n  liverpool_bay       0.36 s  ok  liverpool_bay.nc\n  seagrass            0.24 s  ok  seagrass.nc\n  couette             0.68 s  ok  couette.nc\n  channel             0.70 s  ok  channel.nc\n  estuary             0.89 s  ok  estuary.nc\n  reynolds            2.25 s  ok  reynolds.nc\n  gotland             2.71 s  ok  gotland.nc\n  nns_seasonal        2.88 s  ok  nns_seasonal.nc\n  medsea_east         2.96 s  ok  EMED1D_annual_daily.nc\n  flex                3.59 s  ok  flex.nc\n  blacksea            3.64 s  ok  blacksea.nc\n  lago_maggiore       4.30 s  ok  lago_maggiore.nc\n  nns_annual          4.51 s  ok  nns_annual.nc\n  wave_breaking       4.96 s  ok  wave_breaking.nc\n  asics_med           5.90 s  ok  Asics_Med_keps.nc\n  resolute            5.70 s  ok  all.nc ice.nc\n  medsea_west         6.36 s  ok  WMED1D_annual_daily.nc\n  langmuir           10.85 s  ok  langmuir.nc\n  ows_papa           19.57 s  ok  ows_papa_keps_meteo.nc\n  plume              59.72 s  ok  plume.nc",
+   "seconds": 61.0,
+   "log": "Running 22 case(s) with: <code>/build/gotm\n  entrainment         0.24 s  ok  entrainment.nc\n  rouse               0.36 s  ok  rouse.nc\n  liverpool_bay       0.38 s  ok  liverpool_bay.nc\n  seagrass            0.25 s  ok  seagrass.nc\n  couette             0.72 s  ok  couette.nc\n  channel             0.72 s  ok  channel.nc\n  estuary             0.75 s  ok  estuary.nc\n  reynolds            1.78 s  ok  reynolds.nc\n  gotland             2.70 s  ok  gotland.nc\n  medsea_east         3.53 s  ok  EMED1D_annual_daily.nc\n  flex                3.73 s  ok  flex.nc\n  nns_seasonal        3.88 s  ok  nns_seasonal.nc\n  nns_annual          3.86 s  ok  nns_annual.nc\n  blacksea            4.05 s  ok  blacksea.nc\n  lago_maggiore       4.38 s  ok  lago_maggiore.nc\n  resolute            5.04 s  ok  all.nc ice.nc\n  asics_med           5.62 s  ok  Asics_Med_keps.nc\n  medsea_west         5.77 s  ok  WMED1D_annual_daily.nc\n  wave_breaking       5.87 s  ok  wave_breaking.nc\n  langmuir            9.93 s  ok  langmuir.nc\n  ows_papa           19.85 s  ok  ows_papa_keps_meteo.nc\n  plume              60.85 s  ok  plume.nc",
    "items": [
     {
      "name": "asics_med",
@@ -163,16 +163,16 @@
   },
   {
    "name": "Same results as the previous run",
-   "state": "failed",
-   "seconds": 32.7,
-   "log": "  asics_med/Asics_Med_keps.nc: 4 variable(s) differ\n      taux: max abs diff 7.792e-03\n      tauy: max abs diff 1.279e-02\n      tx: max abs diff 7.792e-03\n      ty: max abs diff 1.279e-02\n  blacksea/blacksea.nc: 4 variable(s) differ\n      taux: max abs diff 3.841e-02\n      tauy: max abs diff 6.372e-02\n      tx: max abs diff 3.841e-02\n      ty: max abs diff 6.372e-02\n  couette/couette.nc: 2 variable(s) differ\n      taux: max abs diff 1.026e+00\n      tx: max abs diff 1.026e+00\n  entrainment/entrainment.nc: 2 variable(s) differ\n      taux: max abs diff 1.026e-01\n      tx: max abs diff 1.026e-01\n  estuary/estuary.nc: 2 variable(s) differ\n      tauy: max abs diff 1.026e-02\n      ty: max abs diff 1.026e-02\n  flex/flex.nc: 4 variable(s) differ\n      taux: max abs diff 3.950e-01\n      tauy: max abs diff 6.464e-01\n      tx: max abs diff 3.950e-01\n      ty: max abs diff 6.464e-01\n  gotland/gotland.nc: 4 variable(s) differ\n      taux: max abs diff 2.494e-03\n      tauy: max abs diff 2.099e-02\n      tx: max abs diff 2.494e-03\n      ty: max abs diff 2.099e-02\n  lago_maggiore/lago_maggiore.nc: 2 variable(s) differ\n      tauy: max abs diff 3.468e-04\n      ty: max abs diff 3.468e-04\n  langmuir/langmuir.nc: 4 variable(s) differ\n      taux: max abs diff 1.634e-01\n      tauy: max abs diff 8.958e-02\n      tx: max abs diff 1.634e-01\n      ty: max abs diff 8.958e-02\n  liverpool_bay/liverpool_bay.nc: 4 variable(s) differ\n      taux: max abs diff 2.718e-03\n      tauy: max abs diff 2.376e-03\n      tx: max abs diff 2.718e-03\n      ty: max abs diff 2.376e-03\n  medsea_east/EMED1D_annual_daily.nc: 4 variable(s) differ\n      taux: max abs diff 4.179e-02\n      tauy: max abs diff 2.433e-02\n      tx: max abs diff 4.179e-02\n      ty: max abs diff 2.433e-02\n  medsea_west/WMED1D_annual_daily.nc: 4 variable(s) differ\n      taux: max abs diff 2.495e-02\n      tauy: max abs diff 1.456e-02\n      tx: max abs diff 2.495e-02\n      ty: max abs diff 1.456e-02\n  nns_annual/nns_annual.nc: 4 variable(s) differ\n      taux: max abs diff 1.661e-01\n      tauy: max abs diff 2.648e-01\n      tx: max abs diff 1.661e-01\n      ty: max abs diff 2.648e-01\n  nns_seasonal/nns_seasonal.nc: 4 variable(s) differ\n      taux: max abs diff 1.082e-02\n      tauy: max abs diff 6.244e-03\n      tx: max abs diff 1.082e-02\n      ty: max abs diff 6.244e-03\n  ows_papa/ows_papa_keps_meteo.nc: 4 variable(s) differ\n      taux: max abs diff 9.348e-03\n      tauy: max abs diff 1.078e-02\n      tx: max abs diff 9.348e-03\n      ty: max abs diff 1.078e-02\n  reynolds/reynolds.nc: 4 variable(s) differ\n      taux: max abs diff 1.374e-02\n      tauy: max abs diff 4.948e-03\n      tx: max abs diff 1.374e-02\n      ty: max abs diff 4.948e-03\n  wave_breaking/wave_breaking.nc: 2 variable(s) differ\n      taux: max abs diff 1.026e+00\n      tx: max abs diff 1.026e+00\n6/23 file(s) bit-identical",
+   "state": "passed",
+   "seconds": 33.1,
+   "log": "23/23 file(s) bit-identical",
    "items": []
   },
   {
    "name": "Python tests",
    "state": "passed",
-   "seconds": 107.7,
-   "log": "... (850 earlier lines left out)\n[819/923] Building Fortran object extern/fabm/models/iow/CMakeFiles/fabm_models_iow.dir/age/iow_age.F90.o\n[820/923] Building Fortran object extern/fabm/models/au/CMakeFiles/fabm_models_au.dir/model_library.F90.o\n[821/923] Building Fortran object extern/fabm/models/examples/CMakeFiles/fabm_models_examples.dir/nonlocal.F90.o\n[822/923] Building Fortran object extern/fabm/CMakeFiles/fabm_base.dir/src/fabm_particle.F90.o\n[823/923] Building Fortran object extern/fabm/CMakeFiles/fabm_base.dir/src/builtin/source.F90.o\n[824/923] Building Fortran object extern/fabm/CMakeFiles/fabm.dir/src/fabm_graph.F90.o\n[825/923] Building Fortran object extern/fabm/models/akvaplan/CMakeFiles/fabm_models_akvaplan.dir/antiparasitic.F90.o\n[826/923] Building Fortran object extern/fabm/models/bb/CMakeFiles/fabm_models_bb.dir/bb_model_library.F90.o\n[827/923] Building Fortran object extern/fabm/models/gotm/CMakeFiles/fabm_models_gotm.dir/npzd.F90.o\n[828/923] Building Fortran object extern/fabm/models/gotm/CMakeFiles/fabm_models_gotm.dir/fasham.F90.o\n[829/923] Building Fortran object extern/fabm/models/gotm/CMakeFiles/fabm_models_gotm.dir/ergom.F90.o\n[830/923] Building Fortran object extern/fabm/models/examples/CMakeFiles/fabm_models_examples.dir/npzd/examples_npzd_model_library.F90.o\n[831/923] Building Fortran object extern/fabm/models/niva/CMakeFiles/fabm_models_niva.dir/brom/brom_bioplast.F90.o\n[832/923] Building Fortran object extern/fabm/models/examples/CMakeFiles/fabm_models_examples.dir/particle/passive_particle.F90.o\n[833/923] Building Fortran object extern/fabm/models/niva/CMakeFiles/fabm_models_niva.dir/brom/brom_carb.F90.o\n[834/923] Building Fortran object extern/fabm/CMakeFiles/fabm_base.dir/src/builtin/scale.F90.o\n[835/923] Building Fortran object extern/fabm/models/csiro/CMakeFiles/fabm_models_csiro.dir/seagrass.F90.o\n[836/923] Building Fortran object extern/fabm/models/iow/CMakeFiles/fabm_models_iow.dir/spm/spm.F90.o\n[837/923] Building Fortran object extern/fabm/models/niva/CMakeFiles/fabm_models_niva.dir/brom/brom_bio.F90.o\n[838/923] Building Fortran object extern/fabm/models/akvaplan/CMakeFiles/fabm_models_akvaplan.dir/akvaplan_model_library.F90.o\n[839/923] Building Fortran object extern/fabm/models/niva/CMakeFiles/fabm_models_niva.dir/roms/niva_roms_npzd_Franks.F90.o\n[840/923] Building Fortran object extern/fabm/models/niva/CMakeFiles/fabm_models_niva.dir/oxydep/oxydep.F90.o\n[841/923] Building Fortran object extern/fabm/models/jrc/CMakeFiles/fabm_models_jrc.dir/bsem/bsem.F90.o\n[842/923] Building Fortran object extern/fabm/models/niva/CMakeFiles/fabm_models_niva.dir/domcast/domcast.F90.o\n[843/923] Building Fortran object extern/fabm/models/niva/CMakeFiles/fabm_models_niva.dir/brom/brom_eqconst.F90.o\n[844/923] Building Fortran object extern/fabm/models/niva/CMakeFiles/fabm_models_niva.dir/brom/brom_salt.F90.o\n[845/923] Building Fortran object extern/fabm/models/pml/CMakeFiles/fabm_models_pml.dir/carbonate/carbonate.F90.o\n[846/923] Building Fortran object extern/fabm/CMakeFiles/fabm.dir/src/fabm_task_order.F90.o\n[847/923] Building Fortran object extern/fabm/models/msi/CMakeFiles/fabm_models_msi.dir/ergom1.F90.o\n[848/923] Building Fortran object extern/fabm/models/iow/CMakeFiles/fabm_models_iow.dir/ergom/ergom_cgt.F90.o\n[849/923] Building Fortran object extern/fabm/models/csiro/CMakeFiles/fabm_models_csiro.dir/csiro_model_library.F90.o\n[850/923] Building Fortran object extern/fabm/models/su/CMakeFiles/fabm_models_su.dir/npz.F90.o\n[851/923] Building Fortran object extern/fabm/models/jrc/CMakeFiles/fabm_models_jrc.dir/med_ergom/med_ergom.F90.o\n[852/923] Building Fortran object extern/fabm/models/su/CMakeFiles/fabm_models_su.dir/pools.F90.o\n[853/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/ergom_split/ergom_utilities.F90.o\n[854/923] Building Fortran object extern/fabm/CMakeFiles/fabm_base.dir/src/builtin/time_filter.F90.o\n[855/923] Building Fortran object extern/fabm/models/su/CMakeFiles/fabm_models_su.dir/light_cycle.F90.o\n[856/923] Building Fortran object extern/gsw/CMakeFiles/gsw_objects.dir/toolbox/gsw_rr68_interp_sa_ct.f90.o\n[857/923] Building Fortran object extern/fabm/models/gotm/CMakeFiles/fabm_models_gotm.dir/gotm_model_library.F90.o\n[858/923] Building Fortran object extern/fabm/models/selma/CMakeFiles/fabm_models_selma.dir/phytoplankton.F90.o\n[859/923] Building Fortran object extern/fabm/models/pml/CMakeFiles/fabm_models_pml.dir/pml_model_library.F90.o\n[860/923] Building Fortran object extern/fabm/models/su/CMakeFiles/fabm_models_su.dir/algae.F90.o\n[861/923] Building Fortran object extern/fabm/models/selma/CMakeFiles/fabm_models_selma.dir/selma.F90.o\n[862/923] Building Fortran object extern/fabm/models/selma/CMakeFiles/fabm_models_selma.dir/zooplankton.F90.o\n[863/923] Building Fortran object extern/fabm/models/su/CMakeFiles/fabm_models_su.dir/bacteria.F90.o\n[864/923] Building Fortran object extern/fabm/models/pml/CMakeFiles/fabm_models_pml.dir/carbonate/co2_dyn.F90.o\n[865/923] Building Fortran object extern/fabm/models/msi/CMakeFiles/fabm_models_msi.dir/msi_model_library.F90.o\n[866/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/halogen/uv.F90.o\n[867/923] Linking Fortran static library extern/gsw/libgsw.a\n[868/923] Building Fortran object extern/fabm/models/iow/CMakeFiles/fabm_models_iow.dir/iow_model_library.F90.o\n[869/923] Linking Fortran static library util/libutil.a\n[870/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/phy_feedback/phy_feedback.F90.o\n[871/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/halogen/halogen.F90.o\n[872/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/diatoms/diatoms.F90.o\n[873/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/ergom_split/ergom_base.F90.o\n[874/923] Linking Fortran static library input/libinput_manager.a\n[875/923] Linking Fortran static library turbulence/libturbulence.a\n[876/923] Building Fortran object extern/fabm/models/niva/CMakeFiles/fabm_models_niva.dir/brom/brom_redox.F90.o\n[877/923] Building Fortran object extern/fabm/models/jrc/CMakeFiles/fabm_models_jrc.dir/jrc_model_library.F90.o\n[878/923] Linking Fortran static library config/libconfig.a\n[879/923] Building Fortran object extern/fabm/CMakeFiles/fabm_base.dir/src/fabm_expressions.F90.o\n[880/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/ergom_split/ergom_zoo.F90.o\n[881/923] Linking Fortran static library stokes_drift/libstokes_drift.a\n[882/923] Linking Fortran static library airsea/libairsea_driver.a\n[883/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/clc/clc_base.F90.o\n[884/923] Linking Fortran static library observations/libobservations.a\n[885/923] Linking Fortran static library meanflow/libmeanflow.a\n[886/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/clc/clc_recruitive_cells.F90.o\n[887/923] Building Fortran object extern/fabm/models/examples/CMakeFiles/fabm_models_examples.dir/mean.F90.o\n[888/923] Linking Fortran static library seagrass/libseagrass.a\n[889/923] Building Fortran object extern/fabm/models/selma/CMakeFiles/fabm_models_selma.dir/selma_model_library.F90.o\n[890/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/clc/clc_heterocysts.F90.o\n[891/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/clc/clc_akinetes.F90.o\n[892/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/clc/clc_vegetative_cells.F90.o\n[893/923] Building Fortran object extern/fabm/CMakeFiles/fabm_base.dir/src/builtin/sum.F90.o\n[894/923] Building Fortran object extern/fabm/CMakeFiles/fabm_base.dir/src/builtin/depth_mapping.F90.o\n[895/923] Building Fortran object gotmlib/CMakeFiles/gotm.dir/register_all_variables.F90.o\n[896/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/dinoflag/dinoflag.F90.o\n[897/923] Building Fortran object extern/fabm/models/examples/CMakeFiles/fabm_models_examples.dir/particle/depth_integrated_predator.F90.o\n[898/923] Building Fortran object extern/fabm/models/examples/CMakeFiles/fabm_models_examples.dir/particle/examples_particle_model_library.F90.o\n[899/923] Building Fortran object extern/fabm/models/nersc/CMakeFiles/fabm_models_nersc.dir/ecosmo/ecosmo_operational.F90.o\n[900/923] Building Fortran object extern/fabm/models/nersc/CMakeFiles/fabm_models_nersc.dir/nersc_model_library.F90.o\n[901/923] Building Fortran object extern/fabm/models/examples/CMakeFiles/fabm_models_examples.dir/examples_model_library.F90.o\n[902/923] Building Fortran object extern/fabm/CMakeFiles/fabm.dir/src/fabm_job.F90.o\n[903/923] Building Fortran object extern/fabm/models/niva/CMakeFiles/fabm_models_niva.dir/niva_model_library.F90.o\n[904/923] Building Fortran object extern/fabm/CMakeFiles/fabm_base.dir/src/builtin/model_library.F90.o\n[905/923] Building Fortran object extern/fabm/CMakeFiles/fabm.dir/src/fabm_coupling.F90.o\n[906/923] Building Fortran object extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/uhh_model_library.F90.o\n[907/923] Building Fortran object extern/fabm/models/su/CMakeFiles/fabm_models_su.dir/mixo.F90.o\n[908/923] Building Fortran object extern/fabm/CMakeFiles/fabm.dir/src/fabm_work.F90.o\n[909/923] Building Fortran object extern/fabm/models/su/CMakeFiles/fabm_models_su.dir/su_model_library.F90.o\n[910/923] Building Fortran object extern/fabm/CMakeFiles/fabm.dir/fabm_library.F90.o\n[911/923] Building Fortran object extern/fabm/CMakeFiles/fabm.dir/src/fabm.F90.o\n[912/923] Building Fortran object gotmlib/CMakeFiles/gotm.dir/print_version.F90.o\n[913/923] Building Fortran object extern/fabm/CMakeFiles/fabm.dir/src/fabm_v0_compatibility.F90.o\n[914/923] Linking Fortran static library extern/fabm/libfabm.a\n[915/923] Building Fortran object fabm/CMakeFiles/gotm_fabm.dir/gotm_fabm.F90.o\n[916/923] Linking Fortran static library fabm/libgotm_fabm.a\n[917/923] Building Fortran object fabm/CMakeFiles/gotm_fabm_io.dir/gotm_fabm_input.F90.o\n[918/923] Linking Fortran static library fabm/libgotm_fabm_io.a\n[919/923] Building Fortran object gotmlib/CMakeFiles/gotm.dir/gotm.F90.o\n[920/923] Building Fortran object gotmlib/CMakeFiles/gotm.dir/cmdline.F90.o\n[921/923] Linking Fortran static library gotmlib/libgotm.a\n[922/923] Building Fortran object CMakeFiles/gotm_exe.dir/src/gotm/main.F90.o\n[923/923] Linking Fortran executable gotm\n============================= test session starts ==============================\nplatform linux -- Python 3.15.2, pytest-9.2.0, pluggy-1.7.0 -- <home>/miniconda3/envs/gotm-nightly/bin/python\ncachedir: .pytest_cache\ngotm-cases: <gotm-cases>  executable: <code>/build/default/gotm\nrootdir: <code>\nconfigfile: pyproject.toml\ncollecting ... collected 85 items\n\npython/tests/test_columns.py::test_columns_bit_identical PASSED          [  1%]\npython/tests/test_columns.py::test_shared_settings_checked PASSED        [  2%]\npython/tests/test_columns.py::test_simulation_after_columns PASSED       [  3%]\npython/tests/test_columns.py::test_gather_scatter PASSED                 [  4%]\npython/tests/test_columns.py::test_columns_with_ice_bit_identical SKIPPED [  5%]\npython/tests/test_component.py::test_only_overridden_hooks_are_called PASSED [  7%]\npython/tests/test_component.py::test_after_orders_components PASSED      [  8%]\npython/tests/test_component.py::test_cycle_is_an_error PASSED            [  9%]\npython/tests/test_component.py::test_duplicate_names_are_an_error PASSED [ 10%]\npython/tests/test_component.py::test_default_name_is_class_name PASSED   [ 11%]\npython/tests/test_configure.py::test_switches_read_from_cmake PASSED     [ 12%]\npython/tests/test_configure.py::test_every_configuration_resolves PASSED [ 14%]\npython/tests/test_configure.py::test_order_and_overrides PASSED          [ 15%]\npython/tests/test_configure.py::test_all_addons_only_switches_of_this_tree PASSED [ 16%]\npython/tests/test_configure.py::test_errors PASSED                       [ 17%]\npython/tests/test_configure.py::test_cli_prints_command PASSED           [ 18%]\npython/tests/test_configure.py::test_presets PASSED                      [ 20%]\npython/tests/test_configure.py::test_default_build_dir PASSED            [ 21%]\npython/tests/test_configure.py::test_build_root PASSED                   [ 22%]\npython/tests/test_configure.py::test_project_presets_in_step PASSED      [ 23%]\npython/tests/test_configure.py::test_user_presets PASSED                 [ 24%]\npython/tests/test_configure.py::test_presets_refuses_local_settings PASSED [ 25%]\npython/tests/test_fluxes.py::test_input_source_equals_constant PASSED    [ 27%]\npython/tests/test_fluxes.py::test_fluxes_for_sst PASSED                  [ 28%]\npython/tests/test_notebook.py::test_cells PASSED                         [ 29%]\npython/tests/test_notebook.py::test_cli_examples PASSED                  [ 30%]\npython/tests/test_python_road.py::test_julian_day PASSED                 [ 31%]\npython/tests/test_python_road.py::test_gridinterpol_ends_and_interior PASSED [ 32%]\npython/tests/test_python_road.py::test_config_paths_and_yaml_conventions PASSED [ 34%]\npython/tests/test_python_road.py::test_python_road_bit_identical[gotland] PASSED [ 35%]\npython/tests/test_python_road.py::test_python_road_bit_identical[liverpool_bay] PASSED [ 36%]\npython/tests/test_python_road.py::test_recorder_and_config_override PASSED [ 37%]\npython/tests/test_python_road.py::test_ensemble PASSED                   [ 38%]\npython/tests/test_python_road.py::test_ensemble_from_configs PASSED      [ 40%]\npython/tests/test_simulation.py::test_run_with_component PASSED          [ 41%]\npython/tests/test_simulation.py::test_state_can_be_changed_from_python PASSED [ 42%]\npython/tests/test_simulation.py::test_simulations_in_sequence PASSED     [ 43%]\npython/tests/test_simulation.py::test_fabm_simulations_in_sequence PASSED [ 44%]\npython/tests/test_simulation.py::test_bit_identical_with_executable PASSED [ 45%]\npython/tests/test_turbulence.py::test_columns_are_independent PASSED     [ 47%]\npython/tests/test_turbulence.py::test_extra_production_and_mask PASSED   [ 48%]\npython/tests/test_turbulence.py::test_shapes_are_checked PASSED          [ 49%]\npython/tests/test_turbulence.py::test_3d_equals_columns PASSED           [ 50%]\npython/tests/test_turbulence.py::test_output_goes_to_logger PASSED       [ 51%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\"}] PASSED [ 52%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"scnd\":{\"method\":\"quasi_eq\"}}] PASSED [ 54%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"scnd\":{\"method\":\"quasi_eq_h15\"}}] PASSED [ 55%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"scnd\":{\"kb_method\":\"prognostic\"}}] PASSED [ 56%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"len_scale_method\":\"omega\"}] PASSED [ 57%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"len_scale_method\":\"gls\"}] PASSED [ 58%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"tke_method\":\"Mellor_Yamada\",\"len_scale_method\":\"Mellor_Yamada\"}] PASSED [ 60%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"Blackadar\"}] PASSED [ 61%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"iw\":{\"method\":\"Mellor\"}}] PASSED [ 62%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"iw\":{\"method\":\"Large\"}}] PASSED [ 63%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"stab_method\":\"constant\"}] PASSED [ 64%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"stab_method\":\"Munk_Anderson\"}] PASSED [ 65%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"stab_method\":\"Schumann_Gerz\"}] PASSED [ 67%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"stab_method\":\"ICON\"}] PASSED [ 68%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"parabolic\"}] PASSED [ 69%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"triangular\"}] PASSED [ 70%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"Xing_Davies\"}] PASSED [ 71%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"Robert_Ouellet\"}] PASSED [ 72%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"Blackadar\"}] PASSED [ 74%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"Bougeault_Andre\"}] PASSED [ 75%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"tke\",\"len_scale_method\":\"parabolic\"}] PASSED [ 76%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"tke\",\"len_scale_method\":\"triangular\"}] PASSED [ 77%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"tke\",\"len_scale_method\":\"Xing_Davies\"}] PASSED [ 78%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"tke\",\"len_scale_method\":\"Robert_Ouellet\"}] PASSED [ 80%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"tke\",\"len_scale_method\":\"Blackadar\"}] PASSED [ 81%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"tke\",\"len_scale_method\":\"Bougeault_Andre\"}] PASSED [ 82%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"len_scale_method\":\"dissipation\"}] PASSED [ 83%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"len_scale_method\":\"omega\"}] PASSED [ 84%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"len_scale_method\":\"gls\"}] PASSED [ 85%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"Mellor_Yamada\",\"len_scale_method\":\"Mellor_Yamada\"}] PASSED [ 87%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"no_model\"}] PASSED [ 88%]\npython/tests/test_turbulence.py::test_kbot_is_checked PASSED             [ 89%]\npython/tests/test_turbulence.py::test_new_model_finishes_the_previous_one PASSED [ 90%]\npython/tests/test_update.py::test_latest_unchanged PASSED                [ 91%]\npython/tests/test_update.py::test_cases_unchanged PASSED                 [ 92%]\npython/tests/test_update.py::test_from_v6 PASSED                         [ 94%]\npython/tests/test_update.py::test_from_v5 PASSED                         [ 95%]\npython/tests/test_update.py::test_notes PASSED                           [ 96%]\npython/tests/test_update.py::test_newer_version_refused PASSED           [ 97%]\npython/tests/test_update.py::test_cli PASSED                             [ 98%]\npython/tests/test_update.py::test_cli_with_gotm PASSED                   [100%]\n\n=================== 84 passed, 1 skipped in 74.33s (0:01:14) ===================",
+   "seconds": 90.6,
+   "log": "CMake Warning (deprecated) at extern/gsw/CMakeLists.txt:1 (cmake_minimum_required):\n  Compatibility with CMake < 3.10 will be removed from a future version of\n  CMake.\n\n  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n  to tell CMake that the project requires at least <min> but has been updated\n  to work with policies introduced by <max> or earlier.\nThis warning is for project developers.  Use -Wno-author or -Wno-deprecated\nto suppress it.\n\n-- Option: GSW_BUILD_STATIC_LIBS: ON\n-- Option: GSW_BUILD_SHARED_LIBS: OFF\n-- fortran-yaml: <code>/extern/flexout/extern/fortran-yaml 3657311\n-- Configuring done (0.4s)\n-- Generating done (0.1s)\n-- Build files have been written to: <code>/build/default\n[1/47] Generating Fortran dyndep file extern/flexout/src/CMakeFiles/field_manager.dir/Fortran.dd\n[2/47] Generating Fortran dyndep file extern/yaml/CMakeFiles/yaml.dir/Fortran.dd\n[3/47] Generating Fortran dyndep file util/CMakeFiles/gotm_kinds.dir/Fortran.dd\n[4/47] Generating Fortran dyndep file util/CMakeFiles/jmfwg06.dir/Fortran.dd\n[5/47] Generating Fortran dyndep file extern/flexout/src/CMakeFiles/output_manager.dir/Fortran.dd\n[6/47] Retrieving description of last FABM commit...\n[7/44] Generating Fortran dyndep file extern/fabm/CMakeFiles/fabm_base.dir/Fortran.dd\n[8/44] Generating Fortran dyndep file airsea/CMakeFiles/airsea.dir/Fortran.dd\n[9/44] Generating Fortran dyndep file extern/gsw/CMakeFiles/gsw_objects.dir/Fortran.dd\n[10/44] Generating Fortran dyndep file extern/fabm/models/akvaplan/CMakeFiles/fabm_models_akvaplan.dir/Fortran.dd\n[11/44] Generating Fortran dyndep file extern/fabm/models/iow/CMakeFiles/fabm_models_iow.dir/Fortran.dd\n[12/44] Generating Fortran dyndep file extern/fabm/models/selma/CMakeFiles/fabm_models_selma.dir/Fortran.dd\n[13/44] Generating Fortran dyndep file extern/fabm/models/uhh/CMakeFiles/fabm_models_uhh.dir/Fortran.dd\n[14/44] Generating Fortran dyndep file extern/fabm/models/jrc/CMakeFiles/fabm_models_jrc.dir/Fortran.dd\n[15/44] Generating Fortran dyndep file extern/fabm/models/csiro/CMakeFiles/fabm_models_csiro.dir/Fortran.dd\n[16/44] Generating Fortran dyndep file extern/fabm/models/au/CMakeFiles/fabm_models_au.dir/Fortran.dd\n[17/44] Generating Fortran dyndep file extern/fabm/models/examples/CMakeFiles/fabm_models_examples.dir/Fortran.dd\n[18/44] Generating Fortran dyndep file extern/fabm/models/niva/CMakeFiles/fabm_models_niva.dir/Fortran.dd\n[19/44] Generating Fortran dyndep file extern/fabm/models/bb/CMakeFiles/fabm_models_bb.dir/Fortran.dd\n[20/44] Generating Fortran dyndep file extern/fabm/models/msi/CMakeFiles/fabm_models_msi.dir/Fortran.dd\n[21/44] Generating Fortran dyndep file extern/fabm/models/gotm/CMakeFiles/fabm_models_gotm.dir/Fortran.dd\n[22/44] Generating Fortran dyndep file extern/fabm/models/pml/CMakeFiles/fabm_models_pml.dir/Fortran.dd\n[23/44] Generating Fortran dyndep file extern/fabm/models/nersc/CMakeFiles/fabm_models_nersc.dir/Fortran.dd\n[24/44] Generating Fortran dyndep file extern/fabm/models/su/CMakeFiles/fabm_models_su.dir/Fortran.dd\n[25/44] Generating Fortran dyndep file extern/gsw/CMakeFiles/gsw_static.dir/Fortran.dd\n[26/44] Retrieving description of last GOTM commit...\n-- On branch pre-v7 with commit id v6.0.0-427-gc06f2a93\n[27/44] Generating Fortran dyndep file extern/fabm/CMakeFiles/fabm.dir/Fortran.dd\n[28/44] Building Fortran preprocessed util/CMakeFiles/util.dir/gotm_version.F90-pp.f90\n[29/44] Generating Fortran dyndep file util/CMakeFiles/util.dir/Fortran.dd\n[30/44] Generating Fortran dyndep file input/CMakeFiles/input_manager.dir/Fortran.dd\n[31/44] Generating Fortran dyndep file fabm/CMakeFiles/gotm_fabm.dir/Fortran.dd\n[32/44] Generating Fortran dyndep file turbulence/CMakeFiles/turbulence.dir/Fortran.dd\n[33/46] Building Fortran object util/CMakeFiles/util.dir/gotm_version.F90.o\n[34/46] Generating Fortran dyndep file config/CMakeFiles/config.dir/Fortran.dd\n[35/46] Generating Fortran dyndep file stokes_drift/CMakeFiles/stokes_drift.dir/Fortran.dd\n[36/46] Generating Fortran dyndep file fabm/CMakeFiles/gotm_fabm_io.dir/Fortran.dd\n[37/46] Generating Fortran dyndep file airsea/CMakeFiles/airsea_driver.dir/Fortran.dd\n[38/46] Generating Fortran dyndep file observations/CMakeFiles/observations.dir/Fortran.dd\n[39/46] Generating Fortran dyndep file meanflow/CMakeFiles/meanflow.dir/Fortran.dd\n[40/46] Building Fortran object turbulence/CMakeFiles/turbulence.dir/gotm_lib_version.F90.o\n[41/46] Generating Fortran dyndep file seagrass/CMakeFiles/seagrass.dir/Fortran.dd\n[42/46] Generating Fortran dyndep file gotmlib/CMakeFiles/gotm.dir/Fortran.dd\n[43/48] Generating Fortran dyndep file CMakeFiles/gotm_exe.dir/Fortran.dd\n[44/49] Linking Fortran static library util/libutil.a\n[45/49] Linking Fortran static library turbulence/libturbulence.a\n[46/49] Building Fortran object gotmlib/CMakeFiles/gotm.dir/print_version.F90.o\n[47/49] Building Fortran object CMakeFiles/gotm_exe.dir/src/gotm/main.F90.o\n[48/49] Linking Fortran static library gotmlib/libgotm.a\n[49/49] Linking Fortran executable gotm\n============================= test session starts ==============================\nplatform linux -- Python 3.15.2, pytest-9.2.0, pluggy-1.7.0 -- <home>/miniconda3/envs/gotm-nightly/bin/python\ncachedir: .pytest_cache\ngotm-cases: <gotm-cases>  executable: <code>/build/default/gotm\nrootdir: <code>\nconfigfile: pyproject.toml\ncollecting ... collected 85 items\n\npython/tests/test_columns.py::test_columns_bit_identical PASSED          [  1%]\npython/tests/test_columns.py::test_shared_settings_checked PASSED        [  2%]\npython/tests/test_columns.py::test_simulation_after_columns PASSED       [  3%]\npython/tests/test_columns.py::test_gather_scatter PASSED                 [  4%]\npython/tests/test_columns.py::test_columns_with_ice_bit_identical SKIPPED [  5%]\npython/tests/test_component.py::test_only_overridden_hooks_are_called PASSED [  7%]\npython/tests/test_component.py::test_after_orders_components PASSED      [  8%]\npython/tests/test_component.py::test_cycle_is_an_error PASSED            [  9%]\npython/tests/test_component.py::test_duplicate_names_are_an_error PASSED [ 10%]\npython/tests/test_component.py::test_default_name_is_class_name PASSED   [ 11%]\npython/tests/test_configure.py::test_switches_read_from_cmake PASSED     [ 12%]\npython/tests/test_configure.py::test_every_configuration_resolves PASSED [ 14%]\npython/tests/test_configure.py::test_order_and_overrides PASSED          [ 15%]\npython/tests/test_configure.py::test_all_addons_only_switches_of_this_tree PASSED [ 16%]\npython/tests/test_configure.py::test_errors PASSED                       [ 17%]\npython/tests/test_configure.py::test_cli_prints_command PASSED           [ 18%]\npython/tests/test_configure.py::test_presets PASSED                      [ 20%]\npython/tests/test_configure.py::test_default_build_dir PASSED            [ 21%]\npython/tests/test_configure.py::test_build_root PASSED                   [ 22%]\npython/tests/test_configure.py::test_project_presets_in_step PASSED      [ 23%]\npython/tests/test_configure.py::test_user_presets PASSED                 [ 24%]\npython/tests/test_configure.py::test_presets_refuses_local_settings PASSED [ 25%]\npython/tests/test_fluxes.py::test_input_source_equals_constant PASSED    [ 27%]\npython/tests/test_fluxes.py::test_fluxes_for_sst PASSED                  [ 28%]\npython/tests/test_notebook.py::test_cells PASSED                         [ 29%]\npython/tests/test_notebook.py::test_cli_examples PASSED                  [ 30%]\npython/tests/test_python_road.py::test_julian_day PASSED                 [ 31%]\npython/tests/test_python_road.py::test_gridinterpol_ends_and_interior PASSED [ 32%]\npython/tests/test_python_road.py::test_config_paths_and_yaml_conventions PASSED [ 34%]\npython/tests/test_python_road.py::test_python_road_bit_identical[gotland] PASSED [ 35%]\npython/tests/test_python_road.py::test_python_road_bit_identical[liverpool_bay] PASSED [ 36%]\npython/tests/test_python_road.py::test_recorder_and_config_override PASSED [ 37%]\npython/tests/test_python_road.py::test_ensemble PASSED                   [ 38%]\npython/tests/test_python_road.py::test_ensemble_from_configs PASSED      [ 40%]\npython/tests/test_simulation.py::test_run_with_component PASSED          [ 41%]\npython/tests/test_simulation.py::test_state_can_be_changed_from_python PASSED [ 42%]\npython/tests/test_simulation.py::test_simulations_in_sequence PASSED     [ 43%]\npython/tests/test_simulation.py::test_fabm_simulations_in_sequence PASSED [ 44%]\npython/tests/test_simulation.py::test_bit_identical_with_executable PASSED [ 45%]\npython/tests/test_turbulence.py::test_columns_are_independent PASSED     [ 47%]\npython/tests/test_turbulence.py::test_extra_production_and_mask PASSED   [ 48%]\npython/tests/test_turbulence.py::test_shapes_are_checked PASSED          [ 49%]\npython/tests/test_turbulence.py::test_3d_equals_columns PASSED           [ 50%]\npython/tests/test_turbulence.py::test_output_goes_to_logger PASSED       [ 51%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\"}] PASSED [ 52%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"scnd\":{\"method\":\"quasi_eq\"}}] PASSED [ 54%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"scnd\":{\"method\":\"quasi_eq_h15\"}}] PASSED [ 55%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"scnd\":{\"kb_method\":\"prognostic\"}}] PASSED [ 56%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"len_scale_method\":\"omega\"}] PASSED [ 57%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"len_scale_method\":\"gls\"}] PASSED [ 58%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"tke_method\":\"Mellor_Yamada\",\"len_scale_method\":\"Mellor_Yamada\"}] PASSED [ 60%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"Blackadar\"}] PASSED [ 61%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"iw\":{\"method\":\"Mellor\"}}] PASSED [ 62%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"second_order\",\"iw\":{\"method\":\"Large\"}}] PASSED [ 63%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"stab_method\":\"constant\"}] PASSED [ 64%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"stab_method\":\"Munk_Anderson\"}] PASSED [ 65%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"stab_method\":\"Schumann_Gerz\"}] PASSED [ 67%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"stab_method\":\"ICON\"}] PASSED [ 68%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"parabolic\"}] PASSED [ 69%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"triangular\"}] PASSED [ 70%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"Xing_Davies\"}] PASSED [ 71%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"Robert_Ouellet\"}] PASSED [ 72%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"Blackadar\"}] PASSED [ 74%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"local_eq\",\"len_scale_method\":\"Bougeault_Andre\"}] PASSED [ 75%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"tke\",\"len_scale_method\":\"parabolic\"}] PASSED [ 76%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"tke\",\"len_scale_method\":\"triangular\"}] PASSED [ 77%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"tke\",\"len_scale_method\":\"Xing_Davies\"}] PASSED [ 78%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"tke\",\"len_scale_method\":\"Robert_Ouellet\"}] PASSED [ 80%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"tke\",\"len_scale_method\":\"Blackadar\"}] PASSED [ 81%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"tke\",\"len_scale_method\":\"Bougeault_Andre\"}] PASSED [ 82%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"len_scale_method\":\"dissipation\"}] PASSED [ 83%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"len_scale_method\":\"omega\"}] PASSED [ 84%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"len_scale_method\":\"gls\"}] PASSED [ 85%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"first_order\",\"tke_method\":\"Mellor_Yamada\",\"len_scale_method\":\"Mellor_Yamada\"}] PASSED [ 87%]\npython/tests/test_turbulence.py::test_state_is_complete[{\"turb_method\":\"no_model\"}] PASSED [ 88%]\npython/tests/test_turbulence.py::test_kbot_is_checked PASSED             [ 89%]\npython/tests/test_turbulence.py::test_new_model_finishes_the_previous_one PASSED [ 90%]\npython/tests/test_update.py::test_latest_unchanged PASSED                [ 91%]\npython/tests/test_update.py::test_cases_unchanged PASSED                 [ 92%]\npython/tests/test_update.py::test_from_v6 PASSED                         [ 94%]\npython/tests/test_update.py::test_from_v5 PASSED                         [ 95%]\npython/tests/test_update.py::test_notes PASSED                           [ 96%]\npython/tests/test_update.py::test_newer_version_refused PASSED           [ 97%]\npython/tests/test_update.py::test_cli PASSED                             [ 98%]\npython/tests/test_update.py::test_cli_with_gotm PASSED                   [100%]\n\n=================== 84 passed, 1 skipped in 75.05s (0:01:15) ===================",
    "items": [
     {
      "name": "test_columns.py::test_columns_bit_identical",
@@ -519,15 +519,15 @@
   {
    "name": "Python and Fortran bit-identical",
    "state": "passed",
-   "seconds": 138.0,
-   "log": "Running 21 case(s) with: <code>/build/default/gotm\n  seagrass            0.25 s  ok  seagrass.nc\n  entrainment         0.25 s  ok  entrainment.nc\n  rouse               0.35 s  ok  rouse.nc\n  liverpool_bay       0.37 s  ok  liverpool_bay.nc\n  channel             0.70 s  ok  channel.nc\n  couette             0.71 s  ok  couette.nc\n  estuary             0.89 s  ok  estuary.nc\n  reynolds            2.23 s  ok  reynolds.nc\n  gotland             2.80 s  ok  gotland.nc\n  flex                2.90 s  ok  flex.nc\n  blacksea            3.05 s  ok  blacksea.nc\n  medsea_east         3.56 s  ok  EMED1D_annual_daily.nc\n  nns_seasonal        3.61 s  ok  nns_seasonal.nc\n  nns_annual          3.64 s  ok  nns_annual.nc\n  lago_maggiore       4.47 s  ok  lago_maggiore.nc\n  wave_breaking       5.57 s  ok  wave_breaking.nc\n  asics_med           6.03 s  ok  Asics_Med_keps.nc\n  medsea_west         6.15 s  ok  WMED1D_annual_daily.nc\n  langmuir           10.40 s  ok  langmuir.nc\n  ows_papa           19.50 s  ok  ows_papa_keps_meteo.nc\n  plume              60.22 s  ok  plume.nc\nRunning 21 case(s) with: <home>/miniconda3/envs/gotm-nightly/bin/python -m gotm run\n  seagrass            0.75 s  ok  seagrass.nc\n  entrainment         0.77 s  ok  entrainment.nc\n  rouse               0.88 s  ok  rouse.nc\n  liverpool_bay       0.90 s  ok  liverpool_bay.nc\n  couette             1.22 s  ok  couette.nc\n  channel             1.26 s  ok  channel.nc\n  estuary             1.49 s  ok  estuary.nc\n  gotland             2.45 s  ok  gotland.nc\n  reynolds            2.90 s  ok  reynolds.nc\n  nns_seasonal        3.43 s  ok  nns_seasonal.nc\n  flex                3.64 s  ok  flex.nc\n  blacksea            4.15 s  ok  blacksea.nc\n  medsea_east         4.22 s  ok  EMED1D_annual_daily.nc\n  lago_maggiore       5.14 s  ok  lago_maggiore.nc\n  nns_annual          5.19 s  ok  nns_annual.nc\n  asics_med           5.66 s  ok  Asics_Med_keps.nc\n  wave_breaking       4.92 s  ok  wave_breaking.nc\n  medsea_west         6.71 s  ok  WMED1D_annual_daily.nc\n  langmuir           11.45 s  ok  langmuir.nc\n  ows_papa           20.31 s  ok  ows_papa_keps_meteo.nc\n  plume              61.91 s  ok  plume.nc\n21/21 file(s) bit-identical",
+   "seconds": 140.1,
+   "log": "Running 21 case(s) with: <code>/build/default/gotm\n  entrainment         0.24 s  ok  entrainment.nc\n  seagrass            0.24 s  ok  seagrass.nc\n  rouse               0.35 s  ok  rouse.nc\n  liverpool_bay       0.37 s  ok  liverpool_bay.nc\n  couette             0.70 s  ok  couette.nc\n  channel             0.71 s  ok  channel.nc\n  estuary             0.87 s  ok  estuary.nc\n  gotland             1.93 s  ok  gotland.nc\n  reynolds            2.06 s  ok  reynolds.nc\n  blacksea            3.06 s  ok  blacksea.nc\n  medsea_east         3.37 s  ok  EMED1D_annual_daily.nc\n  nns_seasonal        3.70 s  ok  nns_seasonal.nc\n  flex                3.82 s  ok  flex.nc\n  nns_annual          4.30 s  ok  nns_annual.nc\n  lago_maggiore       4.55 s  ok  lago_maggiore.nc\n  wave_breaking       5.31 s  ok  wave_breaking.nc\n  medsea_west         5.86 s  ok  WMED1D_annual_daily.nc\n  asics_med           6.13 s  ok  Asics_Med_keps.nc\n  langmuir           10.31 s  ok  langmuir.nc\n  ows_papa           18.65 s  ok  ows_papa_keps_meteo.nc\n  plume              61.25 s  ok  plume.nc\nRunning 21 case(s) with: <home>/miniconda3/envs/gotm-nightly/bin/python -m gotm run\n  entrainment         0.73 s  ok  entrainment.nc\n  seagrass            0.79 s  ok  seagrass.nc\n  rouse               0.92 s  ok  rouse.nc\n  liverpool_bay       0.93 s  ok  liverpool_bay.nc\n  couette             1.23 s  ok  couette.nc\n  channel             1.39 s  ok  channel.nc\n  estuary             1.46 s  ok  estuary.nc\n  gotland             2.88 s  ok  gotland.nc\n  reynolds            2.90 s  ok  reynolds.nc\n  medsea_east         3.57 s  ok  EMED1D_annual_daily.nc\n  blacksea            3.79 s  ok  blacksea.nc\n  flex                4.08 s  ok  flex.nc\n  nns_seasonal        4.16 s  ok  nns_seasonal.nc\n  nns_annual          4.58 s  ok  nns_annual.nc\n  lago_maggiore       5.28 s  ok  lago_maggiore.nc\n  wave_breaking       5.11 s  ok  wave_breaking.nc\n  asics_med           6.31 s  ok  Asics_Med_keps.nc\n  medsea_west         6.78 s  ok  WMED1D_annual_daily.nc\n  langmuir           11.93 s  ok  langmuir.nc\n  ows_papa           19.29 s  ok  ows_papa_keps_meteo.nc\n  plume              62.58 s  ok  plume.nc\n21/21 file(s) bit-identical",
    "items": []
   },
   {
    "name": "Python tests with STIM",
    "state": "passed",
-   "seconds": 140.7,
-   "log": "============================= test session starts ==============================\nplatform linux -- Python 3.15.2, pytest-9.2.0, pluggy-1.7.0 -- <home>/miniconda3/envs/gotm-nightly/bin/python\ncachedir: .pytest_cache\ngotm-cases: <gotm-cases>  executable: <home>/miniconda3/envs/gotm-nightly/bin/gotm\nrootdir: <code>\nconfigfile: pyproject.toml\ncollecting ... collected 13 items\n\npython/tests/test_columns.py::test_columns_bit_identical PASSED          [  7%]\npython/tests/test_columns.py::test_shared_settings_checked PASSED        [ 15%]\npython/tests/test_columns.py::test_simulation_after_columns PASSED       [ 23%]\npython/tests/test_columns.py::test_gather_scatter PASSED                 [ 30%]\npython/tests/test_columns.py::test_columns_with_ice_bit_identical PASSED [ 38%]\npython/tests/test_python_road.py::test_julian_day PASSED                 [ 46%]\npython/tests/test_python_road.py::test_gridinterpol_ends_and_interior PASSED [ 53%]\npython/tests/test_python_road.py::test_config_paths_and_yaml_conventions PASSED [ 61%]\npython/tests/test_python_road.py::test_python_road_bit_identical[gotland] PASSED [ 69%]\npython/tests/test_python_road.py::test_python_road_bit_identical[liverpool_bay] PASSED [ 76%]\npython/tests/test_python_road.py::test_recorder_and_config_override PASSED [ 84%]\npython/tests/test_python_road.py::test_ensemble PASSED                   [ 92%]\npython/tests/test_python_road.py::test_ensemble_from_configs PASSED      [100%]\n\n======================== 13 passed in 126.68s (0:02:06) ========================",
+   "seconds": 140.9,
+   "log": "============================= test session starts ==============================\nplatform linux -- Python 3.15.2, pytest-9.2.0, pluggy-1.7.0 -- <home>/miniconda3/envs/gotm-nightly/bin/python\ncachedir: .pytest_cache\ngotm-cases: <gotm-cases>  executable: <home>/miniconda3/envs/gotm-nightly/bin/gotm\nrootdir: <code>\nconfigfile: pyproject.toml\ncollecting ... collected 13 items\n\npython/tests/test_columns.py::test_columns_bit_identical PASSED          [  7%]\npython/tests/test_columns.py::test_shared_settings_checked PASSED        [ 15%]\npython/tests/test_columns.py::test_simulation_after_columns PASSED       [ 23%]\npython/tests/test_columns.py::test_gather_scatter PASSED                 [ 30%]\npython/tests/test_columns.py::test_columns_with_ice_bit_identical PASSED [ 38%]\npython/tests/test_python_road.py::test_julian_day PASSED                 [ 46%]\npython/tests/test_python_road.py::test_gridinterpol_ends_and_interior PASSED [ 53%]\npython/tests/test_python_road.py::test_config_paths_and_yaml_conventions PASSED [ 61%]\npython/tests/test_python_road.py::test_python_road_bit_identical[gotland] PASSED [ 69%]\npython/tests/test_python_road.py::test_python_road_bit_identical[liverpool_bay] PASSED [ 76%]\npython/tests/test_python_road.py::test_recorder_and_config_override PASSED [ 84%]\npython/tests/test_python_road.py::test_ensemble PASSED                   [ 92%]\npython/tests/test_python_road.py::test_ensemble_from_configs PASSED      [100%]\n\n======================== 13 passed in 126.93s (0:02:06) ========================",
    "items": [
     {
      "name": "test_columns.py::test_columns_bit_identical",
@@ -588,39 +588,27 @@
   {
    "name": "asics_med",
    "state": "passed",
-   "seconds": 5.9,
+   "seconds": 5.62,
    "files": [
     "Asics_Med_keps.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "Asics_Med_keps.nc: taux: max abs diff 7.792e-03",
-    "Asics_Med_keps.nc: tauy: max abs diff 1.279e-02",
-    "Asics_Med_keps.nc: tx: max abs diff 7.792e-03",
-    "Asics_Med_keps.nc: ty: max abs diff 1.279e-02"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "blacksea",
    "state": "passed",
-   "seconds": 3.64,
+   "seconds": 4.05,
    "files": [
     "blacksea.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "blacksea.nc: taux: max abs diff 3.841e-02",
-    "blacksea.nc: tauy: max abs diff 6.372e-02",
-    "blacksea.nc: tx: max abs diff 3.841e-02",
-    "blacksea.nc: ty: max abs diff 6.372e-02"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "channel",
    "state": "passed",
-   "seconds": 0.7,
+   "seconds": 0.72,
    "files": [
     "channel.nc"
    ],
@@ -630,16 +618,12 @@
   {
    "name": "couette",
    "state": "passed",
-   "seconds": 0.68,
+   "seconds": 0.72,
    "files": [
     "couette.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "couette.nc: taux: max abs diff 1.026e+00",
-    "couette.nc: tx: max abs diff 1.026e+00"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "entrainment",
@@ -648,189 +632,123 @@
    "files": [
     "entrainment.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "entrainment.nc: taux: max abs diff 1.026e-01",
-    "entrainment.nc: tx: max abs diff 1.026e-01"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "estuary",
    "state": "passed",
-   "seconds": 0.89,
+   "seconds": 0.75,
    "files": [
     "estuary.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "estuary.nc: tauy: max abs diff 1.026e-02",
-    "estuary.nc: ty: max abs diff 1.026e-02"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "flex",
    "state": "passed",
-   "seconds": 3.59,
+   "seconds": 3.73,
    "files": [
     "flex.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "flex.nc: taux: max abs diff 3.950e-01",
-    "flex.nc: tauy: max abs diff 6.464e-01",
-    "flex.nc: tx: max abs diff 3.950e-01",
-    "flex.nc: ty: max abs diff 6.464e-01"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "gotland",
    "state": "passed",
-   "seconds": 2.71,
+   "seconds": 2.7,
    "files": [
     "gotland.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "gotland.nc: taux: max abs diff 2.494e-03",
-    "gotland.nc: tauy: max abs diff 2.099e-02",
-    "gotland.nc: tx: max abs diff 2.494e-03",
-    "gotland.nc: ty: max abs diff 2.099e-02"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "lago_maggiore",
    "state": "passed",
-   "seconds": 4.3,
+   "seconds": 4.38,
    "files": [
     "lago_maggiore.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "lago_maggiore.nc: tauy: max abs diff 3.468e-04",
-    "lago_maggiore.nc: ty: max abs diff 3.468e-04"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "langmuir",
    "state": "passed",
-   "seconds": 10.85,
+   "seconds": 9.93,
    "files": [
     "langmuir.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "langmuir.nc: taux: max abs diff 1.634e-01",
-    "langmuir.nc: tauy: max abs diff 8.958e-02",
-    "langmuir.nc: tx: max abs diff 1.634e-01",
-    "langmuir.nc: ty: max abs diff 8.958e-02"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "liverpool_bay",
    "state": "passed",
-   "seconds": 0.36,
+   "seconds": 0.38,
    "files": [
     "liverpool_bay.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "liverpool_bay.nc: taux: max abs diff 2.718e-03",
-    "liverpool_bay.nc: tauy: max abs diff 2.376e-03",
-    "liverpool_bay.nc: tx: max abs diff 2.718e-03",
-    "liverpool_bay.nc: ty: max abs diff 2.376e-03"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "medsea_east",
    "state": "passed",
-   "seconds": 2.96,
+   "seconds": 3.53,
    "files": [
     "EMED1D_annual_daily.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "EMED1D_annual_daily.nc: taux: max abs diff 4.179e-02",
-    "EMED1D_annual_daily.nc: tauy: max abs diff 2.433e-02",
-    "EMED1D_annual_daily.nc: tx: max abs diff 4.179e-02",
-    "EMED1D_annual_daily.nc: ty: max abs diff 2.433e-02"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "medsea_west",
    "state": "passed",
-   "seconds": 6.36,
+   "seconds": 5.77,
    "files": [
     "WMED1D_annual_daily.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "WMED1D_annual_daily.nc: taux: max abs diff 2.495e-02",
-    "WMED1D_annual_daily.nc: tauy: max abs diff 1.456e-02",
-    "WMED1D_annual_daily.nc: tx: max abs diff 2.495e-02",
-    "WMED1D_annual_daily.nc: ty: max abs diff 1.456e-02"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "nns_annual",
    "state": "passed",
-   "seconds": 4.51,
+   "seconds": 3.86,
    "files": [
     "nns_annual.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "nns_annual.nc: taux: max abs diff 1.661e-01",
-    "nns_annual.nc: tauy: max abs diff 2.648e-01",
-    "nns_annual.nc: tx: max abs diff 1.661e-01",
-    "nns_annual.nc: ty: max abs diff 2.648e-01"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "nns_seasonal",
    "state": "passed",
-   "seconds": 2.88,
+   "seconds": 3.88,
    "files": [
     "nns_seasonal.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "nns_seasonal.nc: taux: max abs diff 1.082e-02",
-    "nns_seasonal.nc: tauy: max abs diff 6.244e-03",
-    "nns_seasonal.nc: tx: max abs diff 1.082e-02",
-    "nns_seasonal.nc: ty: max abs diff 6.244e-03"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "ows_papa",
    "state": "passed",
-   "seconds": 19.57,
+   "seconds": 19.85,
    "files": [
     "ows_papa_keps_meteo.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "ows_papa_keps_meteo.nc: taux: max abs diff 9.348e-03",
-    "ows_papa_keps_meteo.nc: tauy: max abs diff 1.078e-02",
-    "ows_papa_keps_meteo.nc: tx: max abs diff 9.348e-03",
-    "ows_papa_keps_meteo.nc: ty: max abs diff 1.078e-02"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "plume",
    "state": "passed",
-   "seconds": 59.72,
+   "seconds": 60.85,
    "files": [
     "plume.nc"
    ],
@@ -840,7 +758,7 @@
   {
    "name": "resolute",
    "state": "passed",
-   "seconds": 5.7,
+   "seconds": 5.04,
    "files": [
     "all.nc",
     "ice.nc"
@@ -851,18 +769,12 @@
   {
    "name": "reynolds",
    "state": "passed",
-   "seconds": 2.25,
+   "seconds": 1.78,
    "files": [
     "reynolds.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "reynolds.nc: taux: max abs diff 1.374e-02",
-    "reynolds.nc: tauy: max abs diff 4.948e-03",
-    "reynolds.nc: tx: max abs diff 1.374e-02",
-    "reynolds.nc: ty: max abs diff 4.948e-03"
-   ]
+   "previous": "identical",
+   "python": "identical"
   },
   {
    "name": "rouse",
@@ -877,7 +789,7 @@
   {
    "name": "seagrass",
    "state": "passed",
-   "seconds": 0.24,
+   "seconds": 0.25,
    "files": [
     "seagrass.nc"
    ],
@@ -887,19 +799,12 @@
   {
    "name": "wave_breaking",
    "state": "passed",
-   "seconds": 4.96,
+   "seconds": 5.87,
    "files": [
     "wave_breaking.nc"
    ],
-   "previous": "differs",
-   "python": "identical",
-   "details": [
-    "wave_breaking.nc: taux: max abs diff 1.026e+00",
-    "wave_breaking.nc: tx: max abs diff 1.026e+00"
-   ]
+   "previous": "identical",
+   "python": "identical"
   }
- ],
- "checked": "2026-12-17 01:00 UTC",
- "unchanged_days": 1,
- "newest_commit": "2026-12-15"
+ ]
 }

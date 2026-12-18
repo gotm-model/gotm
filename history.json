@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-18 01:07 UTC",
+  "commit": "c06f2a93",
+  "sha": "c06f2a9353cc63d1d3cd89bba76c719152c739e6",
+  "url": "https://github.com/gotm-model/gotm",
+  "subject": "gotm7_developers: sediment-heat in the table of work in progress; a slide on it: one add-on for GOTM and MBW, with the shallow-lake example",
+  "cases_commit": "c4005b1",
+  "steps": {
+   "Build": "passed",
+   "Unit tests": "passed",
+   "Test cases": "passed",
+   "Same results as the previous run": "passed",
+   "Python tests": "passed",
+   "Python and Fortran bit-identical": "passed",
+   "Python tests with STIM": "passed"
+  }
+ },
+ {
   "time": "2026-12-16 01:08 UTC",
   "commit": "fa714368",
   "sha": "fa7143681ca75bd9a328c950807ed3aa1c1fe2c6",
