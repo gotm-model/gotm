@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-20 01:09 UTC",
+  "commit": "bea4746c",
+  "sha": "bea4746cb0053ace79c3429936e162ed9b3b714e",
+  "url": "https://github.com/gotm-model/gotm",
+  "subject": "docs: links from the user guide to the scientific documentation (science/..., ../science/...: the add-on pages, the case pages, Building, Publications, Externals) open in a new window, as on the Science page (KB 2026-12-19)",
+  "cases_commit": "c4005b1",
+  "steps": {
+   "Build": "passed",
+   "Unit tests": "failed",
+   "Test cases": "passed",
+   "Same results as the previous run": "failed",
+   "Python tests": "passed",
+   "Python and Fortran bit-identical": "passed",
+   "Python tests with STIM": "passed"
+  }
+ },
+ {
   "time": "2026-12-18 01:07 UTC",
   "commit": "c06f2a93",
   "sha": "c06f2a9353cc63d1d3cd89bba76c719152c739e6",
