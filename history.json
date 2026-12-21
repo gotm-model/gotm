@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-21 01:08 UTC",
+  "commit": "45c9aae5",
+  "sha": "45c9aae5e130e58b44537f0b045095af13d432bf",
+  "url": "https://github.com/gotm-model/gotm",
+  "subject": "airsea_variables: set_airsea_variables documents its argument (CI's documentation check failed on 630fb401). tools/doc_status.py --check passes (KB 2026-12-20)",
+  "cases_commit": "c4005b1",
+  "steps": {
+   "Build": "passed",
+   "Unit tests": "passed",
+   "Test cases": "passed",
+   "Same results as the previous run": "passed",
+   "Python tests": "passed",
+   "Python and Fortran bit-identical": "passed",
+   "Python tests with STIM": "passed"
+  }
+ },
+ {
   "time": "2026-12-20 01:09 UTC",
   "commit": "bea4746c",
   "sha": "bea4746cb0053ace79c3429936e162ed9b3b714e",
