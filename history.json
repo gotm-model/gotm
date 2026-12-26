@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-26 01:08 UTC",
+  "commit": "2ec85e06",
+  "sha": "2ec85e0626ec6d197c05507ec2f2cfa851ff7a08",
+  "url": "https://github.com/gotm-model/gotm",
+  "subject": "gotm7_developers.pptx rebuilt: numbered lists count 1, 2, 3 ... in LibreOffice too (pandoc2bb.js gives each item its own startAt; every item was '1.'). Checked in the PDF from LibreOffice",
+  "cases_commit": "c4005b1",
+  "steps": {
+   "Build": "passed",
+   "Unit tests": "passed",
+   "Test cases": "passed",
+   "Same results as the previous run": "passed",
+   "Python tests": "passed",
+   "Python and Fortran bit-identical": "passed",
+   "Python tests with STIM": "passed"
+  }
+ },
+ {
   "time": "2026-12-25 01:08 UTC",
   "commit": "fa93b83c",
   "sha": "fa93b83c3ac358ca659c0c840a1a27803ac1ad33",
