@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-29 01:08 UTC",
+  "commit": "9e255240",
+  "sha": "9e2552409be47213328522a4e08ac47b0638aff2",
+  "url": "https://github.com/gotm-model/gotm",
+  "subject": "v8 preview banner: work in progress, do not use, do not open issues against it; use the released GOTM (6.0.8), as the banner of pre-v7",
+  "cases_commit": "c4005b1",
+  "steps": {
+   "Build": "passed",
+   "Unit tests": "passed",
+   "Test cases": "passed",
+   "Same results as the previous run": "passed",
+   "Python tests": "passed",
+   "Python and Fortran bit-identical": "passed",
+   "Python tests with STIM": "passed"
+  }
+ },
+ {
   "time": "2026-12-26 01:08 UTC",
   "commit": "2ec85e06",
   "sha": "2ec85e0626ec6d197c05507ec2f2cfa851ff7a08",
