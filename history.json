@@ -1,5 +1,22 @@
 [
  {
+  "time": "2026-12-30 01:08 UTC",
+  "commit": "c3f753bc",
+  "sha": "c3f753bcc2b7742c4bd8dc2a189e1f9e7a4dd38b",
+  "url": "https://github.com/gotm-model/gotm",
+  "subject": "gotm7_developers: slide 'Whole columns on threads' (16 ows_papa columns: 4.15 s on 1 thread, 1.03 s on 8 without output; gotm_columns --threads, gotm.Columns(threads=); serial input and output; FABM, STIM and adaptive refused there; records per NetCDF read, shared between columns); 'Towards a column view' updated. 42 slides; checked in the PDF from LibreOffice",
+  "cases_commit": "c4005b1",
+  "steps": {
+   "Build": "passed",
+   "Unit tests": "passed",
+   "Test cases": "passed",
+   "Same results as the previous run": "passed",
+   "Python tests": "passed",
+   "Python and Fortran bit-identical": "passed",
+   "Python tests with STIM": "passed"
+  }
+ },
+ {
   "time": "2026-12-29 01:08 UTC",
   "commit": "9e255240",
   "sha": "9e2552409be47213328522a4e08ac47b0638aff2",
